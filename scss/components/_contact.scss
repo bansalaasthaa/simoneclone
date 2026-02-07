@@ -1,0 +1,106 @@
+.contact {
+  &__grid {
+    @include grid(2, 60px);
+    grid-template-columns: 1fr 1.6fr;
+
+    @include respond-below($breakpoint-md) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__info,
+  &__form {
+    h3 {
+      @include heading($font-size-sm);
+      color: $color-white;
+      margin-bottom: $spacing-lg;
+    }
+  }
+
+  &__info {
+    p {
+      color: $color-text;
+      line-height: 1.8;
+      margin-bottom: 25px;
+      font-size: 16px;
+    }
+  }
+
+  &__details {
+    @include list-reset;
+    margin-bottom: $spacing-xxl;
+
+    li {
+      margin-bottom: $spacing-sm;
+      color: $color-text-light;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+
+      i {
+        color: $color-primary;
+        width: 30px;
+        font-size: 20px;
+      }
+    }
+  }
+
+  &__socials {
+    @include flex(row, flex-start, center);
+    gap: 15px;
+
+    a {
+      @include flex-center;
+      color: $color-text;
+      font-size: 20px;
+      @include transition(all);
+
+      &:hover {
+        color: $color-primary;
+      }
+    }
+  }
+
+  &__row {
+    @include grid(2, $spacing-lg);
+
+    @include respond-below($breakpoint-sm) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__form {
+
+    input,
+    textarea {
+      width: 100%;
+      padding: 14px 18px;
+      background: $color-dark-lighter;
+      border-radius: $radius-md;
+      border: 1px solid $color-border;
+      font-family: inherit;
+      font-size: 16px;
+      color: $color-white;
+      @include transition(border-color);
+
+      &:focus {
+        border-color: $color-primary;
+        outline: none;
+      }
+    }
+
+    textarea {
+      margin-top: $spacing-lg;
+      min-height: 150px;
+      resize: vertical;
+    }
+
+    button {
+      @include button($color-primary, $color-white, $color-primary-dark, $color-white);
+      margin-top: $spacing-lg;
+      padding: 14px 55px;
+      box-shadow: $shadow-md;
+      border-radius: $radius-pill;
+    }
+  }
+}

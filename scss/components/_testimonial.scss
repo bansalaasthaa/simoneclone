@@ -1,0 +1,105 @@
+.testimonial {
+  input {
+    display: none;
+  }
+
+  &__slider {
+    overflow: hidden;
+  }
+
+  &__track {
+    display: flex;
+    width: 200%;
+    @include transition(transform, $transition-slow);
+  }
+
+  &__slide {
+    width: 100%;
+    @include grid(2, $spacing-xxl);
+
+    @include respond-below($breakpoint-sm) {
+      grid-template-columns: 1fr;
+      gap: $spacing-lg;
+    }
+  }
+
+  &__card {
+    background: $color-dark;
+    padding: 30px;
+    border-radius: $radius-md;
+    border: 1px solid $color-border;
+
+    p {
+      font-size: 16px;
+      line-height: 1.8;
+      margin-bottom: $spacing-lg;
+      color: $color-text-light;
+    }
+
+    @include respond-below($breakpoint-sm) {
+      padding: 20px;
+    }
+  }
+
+  &__header {
+    @include flex(row, flex-start, center);
+    gap: $font-size-base;
+    margin-bottom: $spacing-lg;
+
+    img {
+      @include circle(65px);
+      object-fit: cover;
+      border: 3px solid rgba(255, 255, 255, 0.1);
+    }
+
+    h4 {
+      font-size: 17px;
+      color: $color-white;
+      font-weight: $font-weight-semibold;
+      margin-bottom: 2px;
+    }
+
+    span {
+      font-size: 14px;
+      color: $color-text;
+    }
+  }
+
+  &__stars {
+    color: #ffc107;
+    font-size: 14px;
+  }
+
+  &__dots {
+    @include flex(row, center, center);
+    margin-top: $spacing-xxl;
+    gap: $spacing-sm;
+
+    label {
+      @include circle(12px);
+      border: 2px solid $color-primary;
+      cursor: pointer;
+      @include transition(all);
+    }
+  }
+
+  &:has(#slide1:checked) {
+    .testimonial__track {
+      transform: translateX(0%);
+    }
+
+    .testimonial__dots label:nth-child(1) {
+      background: $color-primary;
+    }
+  }
+
+  &:has(#slide2:checked) {
+    .testimonial__track {
+      transform: translateX(-50%);
+    }
+
+    .testimonial__dots label:nth-child(2) {
+      background: $color-primary;
+    }
+  }
+}

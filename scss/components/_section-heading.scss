@@ -1,0 +1,53 @@
+.section-heading {
+    position: relative;
+    text-align: center;
+    margin-bottom: 80px;
+    width: 100%;
+
+    &__bg {
+        @include absolute-center;
+        font-size: 132px; 
+        font-weight: $font-weight-bold;
+        color: rgba(255, 255, 255, 0.05);
+        letter-spacing: 0;
+        white-space: nowrap;
+        z-index: 0;
+        pointer-events: none;
+        text-transform: uppercase;
+        line-height: 1;
+
+        @include respond-below($breakpoint-md) {
+            font-size: 100px;
+        }
+
+        @include respond-below($breakpoint-sm) {
+            font-size: 80px;
+        }
+
+        @include respond-below($breakpoint-xs) {
+            font-size: 60px;
+        }
+    }
+
+    &__title {
+        position: relative;
+        @include heading($font-size-xl); 
+        color: $color-white;
+        z-index: 1;
+        text-transform: capitalize;
+        margin: 0;
+        line-height: 1.2;
+
+        span {
+            display: block;
+            width: 80px;
+            height: 3px;
+            background: $color-primary;
+            margin: 10px auto 0;
+        }
+
+        @include respond-below($breakpoint-sm) {
+            font-size: 28px;
+        }
+    }
+}

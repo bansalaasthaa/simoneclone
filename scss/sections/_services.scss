@@ -1,0 +1,9 @@
+.services {
+  &__grid {
+    @include grid(2, $spacing-xxl 50px);
+
+    @include respond-below($breakpoint-md) {
+      grid-template-columns: 1fr;
+    }
+  }
+}

@@ -1,0 +1,35 @@
+.service-card {
+  @include flex(row, flex-start, flex-start);
+  gap: $spacing-xl;
+  margin-bottom: $spacing-xxl;
+
+  &__icon {
+    @include flex-center;
+    width: 65px;
+    height: 65px;
+    background: $color-dark;
+    border-radius: $radius-md;
+    font-size: 28px;
+    color: $color-primary;
+    box-shadow: $shadow-sm;
+    flex-shrink: 0;
+
+    i {
+      color: $color-primary;
+    }
+  }
+
+  &__content {
+    h3 {
+      @include heading(20px);
+      color: $color-heading;
+      margin-bottom: $spacing-sm;
+    }
+
+    p {
+      color: $color-text;
+      line-height: 1.8;
+      font-size: 15px;
+    }
+  }
+}

@@ -1,0 +1,50 @@
+.resume {
+  &__grid {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+
+    @include respond-below($breakpoint-md) {
+      flex-direction: column;
+      gap: 50px;
+    }
+  }
+
+  &__column {
+    flex: 1;
+    min-width: 0; 
+  }
+
+  &__heading {
+    @include heading(24px);
+    color: $color-white;
+    margin: 0 0 30px 0;
+    padding: 0;
+    height: 40px;
+    display: flex;
+    align-items: flex-end;
+
+    @include respond-below($breakpoint-md) {
+      height: auto;
+      margin-top: 20px;
+    }
+  }
+}
+
+.skills {
+  margin-top: 80px;
+
+  &__grid {
+    @include grid(2, 30px 60px);
+
+    @include respond-below($breakpoint-md) {
+      grid-template-columns: 1fr;
+      gap: 30px;
+    }
+  }
+
+  &__cta {
+    text-align: center;
+    margin-top: 60px;
+  }
+}

@@ -1,0 +1,38 @@
+.footer {
+  padding: 50px 0;
+  background: $color-dark;
+  color: $color-text;
+  font-size: 16px;
+
+  &__content {
+    @include flex(row, space-between, center);
+
+    @include respond-below($breakpoint-sm) {
+      flex-direction: column;
+      text-align: center;
+      gap: 15px;
+    }
+  }
+
+  span {
+    color: $color-primary;
+    font-weight: $font-weight-medium;
+  }
+
+  &__links {
+    a {
+      margin-left: 20px;
+      color: $color-text;
+      text-decoration: none;
+      @include transition(color);
+
+      &:hover {
+        color: $color-primary;
+      }
+
+      @include respond-below($breakpoint-sm) {
+        margin: 0 10px;
+      }
+    }
+  }
+}

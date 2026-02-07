@@ -1,0 +1,44 @@
+.hero__btn {
+  @include button-outline($color-primary);
+
+  &:hover {
+    background: $color-primary;
+    color: $color-black;
+  }
+}
+
+.about__btn {
+  @include button($color-primary, $color-white, $color-primary-dark, $color-white);
+  margin-top: $spacing-xxl;
+  padding: $spacing-md 44px;
+  color: #fff !important;
+}
+
+.skills__btn {
+  display: inline-block;
+  padding: 14px 42px;
+  border: 2px solid $color-text;
+  border-radius: $radius-pill;
+  background: transparent;
+  color: $color-white;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: $font-weight-medium;
+  @include transition(all);
+
+  &:hover {
+    background: #6c757d; 
+    border-color: #6c757d;
+    color: $color-white;
+  }
+
+  i {
+    margin-left: 10px;
+  }
+}
+
+.contact__form button {
+  @include button($color-primary, $color-white, $color-primary-dark, $color-white);
+  margin-top: $spacing-xxl;
+  padding: $spacing-md 44px;
+}

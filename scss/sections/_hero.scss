@@ -1,0 +1,122 @@
+.hero {
+  height: 100vh;
+  position: relative;
+  overflow: hidden;
+  @include flex-center;
+  background-color: $color-dark;
+
+  &__video {
+    @include absolute-cover;
+    overflow: hidden;
+    z-index: 0;
+    background-image: url('../../assets/intro-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+
+  &__overlay {
+    @include overlay($color-black, 0.75);
+    z-index: $z-hero-overlay;
+  }
+
+  &__content {
+    position: relative;
+    z-index: $z-hero-content;
+    text-align: center;
+    color: $color-white;
+    width: 90%;
+    max-width: 800px;
+  }
+
+  &__welcome {
+    font-size: 21px;
+    font-weight: $font-weight-medium;
+    margin-bottom: $spacing-lg;
+    letter-spacing: 5px;
+  }
+
+  &__title {
+    @include heading($font-size-hero);
+    margin-bottom: $spacing-md;
+    text-transform: capitalize;
+    color: $color-white;
+
+    @include respond-below($breakpoint-md) {
+      font-size: 48px;
+    }
+  }
+
+  &__subtitle {
+    font-size: 24px;
+    color: $color-text-light;
+    margin-bottom: 40px;
+    font-weight: $font-weight-regular;
+
+    @include respond-below($breakpoint-md) {
+      font-size: 18px;
+    }
+  }
+
+  &__btn {
+    @include button-outline($color-primary);
+    padding: 14px 45px;
+    font-size: 16px;
+    border-width: 2px;
+    border-radius: $radius-pill;
+
+    &:hover {
+      background: $color-primary;
+      color: $color-white;
+    }
+  }
+
+  &__scroll {
+    position: absolute;
+    bottom: 30px;
+    font-size: 28px;
+    color: $color-white;
+    opacity: 0.8;
+    z-index: $z-hero-content;
+    animation: bounce 2s infinite;
+    cursor: pointer;
+    text-decoration: none;
+  }
+}
+
+@keyframes bounce {
+
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
+    transform: translateY(0);
+  }
+
+  40% {
+    transform: translateY(-10px);
+  }
+
+  60% {
+    transform: translateY(-5px);
+  }
+}
+
+.cursor {
+  opacity: 1;
+  color: $color-primary;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0;
+  }
+}

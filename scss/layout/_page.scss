@@ -1,0 +1,27 @@
+.page {
+  margin-left: $sidebar-width;
+  background-color: $color-dark-alt;
+  color: $color-text;
+  position: relative;
+  overflow-x: clip; 
+}
+
+.section {
+  padding: $spacing-section 0;
+  width: 100%;
+
+  &-light {
+    background-color: $color-dark-alt;
+  }
+
+  &-dark {
+    background-color: $color-dark-lighter;
+  }
+}
+
+.container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 15px;
+  width: 100%;
+}

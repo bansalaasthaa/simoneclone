@@ -1,0 +1,75 @@
+$color-primary: #20c997;
+$color-primary-dark: #17a589;
+$color-danger: #dc3545;
+$color-warning: #ffc107;
+
+$color-dark: #111418;
+$color-dark-alt: #212529;
+$color-dark-lighter: #343a40;
+
+$color-text: #aab1b6;
+$color-text-light: #dee3e4;
+$color-text-lighter: #ffffff;
+$color-heading: #ffffff;
+
+$color-white: #ffffff;
+$color-black: #000000;
+
+$color-bg-light: #212529;
+$color-border: rgba(255, 255, 255, 0.08);
+$color-border-light: rgba(255, 255, 255, 0.1);
+$color-border-alt: rgba(255, 255, 255, 0.12);
+
+$font-family-base: 'Poppins', sans-serif;
+$font-size-base: 16px;
+
+$font-weight-light: 300;
+$font-weight-regular: 400;
+$font-weight-medium: 500;
+$font-weight-semibold: 600;
+$font-weight-bold: 700;
+
+$font-size-hero: 78px;
+$font-size-xxl: 48px;
+$font-size-xl: 36px;
+$font-size-lg: 30px;
+$font-size-md: 24px;
+$font-size-sm: 20px;
+$font-size-xs: 18px;
+$font-size-xxs: 15px;
+
+$spacing-xs: 6px;
+$spacing-sm: 10px;
+$spacing-md: 14px;
+$spacing-lg: 20px;
+$spacing-xl: 24px;
+$spacing-xxl: 30px;
+$spacing-section: 100px;
+$spacing-section-mobile: 70px;
+
+$sidebar-width: 260px;
+$max-content-width: 1200px;
+
+$radius-sm: 4px;
+$radius-md: 6px;
+$radius-lg: 8px;
+$radius-xl: 10px;
+$radius-pill: 50px;
+$radius-circle: 50%;
+
+$transition-base: 0.3s;
+$transition-fast: 0.15s;
+$transition-slow: 0.6s;
+
+$shadow-sm: 0 6px 18px rgba(0, 0, 0, 0.2);
+$shadow-md: 0 10px 30px rgba(0, 0, 0, 0.3);
+
+$z-sidebar: 1000;
+$z-hero-overlay: 1;
+$z-hero-content: 2;
+
+$breakpoint-xs: 576px;
+$breakpoint-sm: 768px;
+$breakpoint-md: 992px;
+$breakpoint-lg: 1200px;
+$breakpoint-xl: 1400px;

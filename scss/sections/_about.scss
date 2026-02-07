@@ -1,0 +1,111 @@
+.about {
+  &__content {
+    @include grid(2, 60px);
+    grid-template-columns: 1.6fr 1fr;
+
+    @include respond-below($breakpoint-md) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__text {
+    h3 {
+      font-size: 28px;
+      font-weight: $font-weight-semibold;
+      margin-bottom: $spacing-lg;
+      line-height: 1.3;
+      color: $color-white;
+
+      span {
+        color: $color-primary;
+      }
+
+      @include respond-below($breakpoint-md) {
+        font-size: 24px;
+      }
+    }
+
+    p {
+      color: $color-text;
+      line-height: 1.8;
+      margin-bottom: $spacing-lg;
+      font-size: 16px;
+    }
+  }
+
+  &__info {
+    ul {
+      @include list-reset;
+    }
+
+    li {
+      padding: 12px 0;
+      border-bottom: 1px solid $color-border;
+      font-size: 16px;
+      color: $color-text-light;
+      display: flex;
+      gap: 10px;
+
+      strong {
+        min-width: 90px;
+        font-weight: $font-weight-semibold;
+        color: $color-white;
+      }
+
+      &:last-child {
+        border-bottom: none;
+      }
+    }
+
+    a {
+      color: $color-primary;
+      text-decoration: none;
+    }
+  }
+
+  &__stats {
+    @include grid(4, 0);
+    margin-top: $spacing-section;
+    text-align: center;
+
+    @include respond-below($breakpoint-md) {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    @include respond-below($breakpoint-sm) {
+      grid-template-columns: 1fr;
+    }
+
+    div {
+      padding: 30px $spacing-lg;
+      border-right: 1px solid $color-border;
+
+      &:last-child {
+        border-right: none;
+      }
+
+      @include respond-below($breakpoint-md) {
+        &:nth-child(2n) {
+          border-right: none;
+        }
+
+        border-bottom: 1px solid $color-border;
+      }
+
+      @include respond-below($breakpoint-sm) {
+        border-right: none;
+      }
+    }
+
+    h4 {
+      @include heading(48px);
+      color: $color-text-light;
+      margin-bottom: 5px;
+    }
+
+    p {
+      color: $color-text;
+      font-size: 16px;
+    }
+  }
+}
